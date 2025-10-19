@@ -63,7 +63,7 @@ class ResponsiveContainer extends StatelessWidget {
 // هذه الدالة تطبق قيود العرض الأقصى للهاتف والتابلت معاً
 Widget buildMobileTabletContent({required Widget child, bool restrictWidth = true}) {
   return Center(
-    child: Container(
+    child: SizedBox(
       // تطبيق الحد الأقصى للعرض (450 بكسل) على الأجهزة العريضة مثل التابلت،
       // لضمان عدم تضخم العناصر.
       width: restrictWidth ? kMaxContentWidth.w : Get.width, 
